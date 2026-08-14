@@ -1,0 +1,67 @@
+body {
+    font-family: Roboto, Geneva, Tahoma, sans-serif;
+    margin: 0;
+}
+
+ul {
+    margin: 0px;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    color: #E5E7EB;
+    text-decoration: none;
+}
+
+h1 {
+    margin:0px;
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+h3 {
+    color: white;
+}
+
+button {
+    background-color: #3882F6;
+    border-color: white;
+    border-style: solid;
+    border-radius: 5px;
+}
+
+p{
+    color: #E5E7EB;
+}
+
+.background-blue {
+    background-color: #1F2937;
+}
+
+.background-gray {
+    background-color: #E5E7EB;
+}
+
+.content {
+    max-width: 1200px;
+    margin:0 auto;
+}
+
+.logo {
+    font-size: 24px;
+    color:#F9FAF8;
+    font-weight: 900;
+}
+
+.body-1 .image {
+    color: #E5E7EB;
+    background-color: #86888d;
+}
+
+.call-to-action {
+    background-color: #3882F6;
+}
