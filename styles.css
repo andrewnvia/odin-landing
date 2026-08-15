@@ -5,6 +5,7 @@ body {
 
 ul {
     margin: 0px;
+    padding:0px;
 }
 
 li {
@@ -53,10 +54,30 @@ p{
     margin:0 auto;
 }
 
+ul, .header, .body-1, .picture-container {
+    display:flex;
+}
+
 .logo {
     font-size: 24px;
     color:#F9FAF8;
     font-weight: 900;
+}
+
+.body-1 button {
+    border-color:#3882F6;
+}
+
+.body-1 .image {
+    color: #E5E7EB;
+    background-color: #86888d;
+}
+
+.body-2 .image {
+    width: 150px;
+    height:150px;
+    border-style: solid;
+    border-color: #3882F6;
 }
 
 .quote {
@@ -70,16 +91,10 @@ p{
     font-size: 18px;
     font-weight: 700
 }
-.body-1 button {
-    border-color:#3882F6;
-}
-.body-1 .image {
-    color: #E5E7EB;
-    background-color: #86888d;
-}
-
 .call-to-action {
+    display: flex;
     background-color: #3882F6;
+    padding:30px 120px;
 }
 
 .footer {
