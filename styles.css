@@ -54,7 +54,7 @@ p{
     margin:0 auto;
 }
 
-ul, .header, .body-1, .picture-container {
+ul, .header, .body-1, .picture-container, .call-to-action {
     display:flex;
 }
 
@@ -92,7 +92,6 @@ ul, .header, .body-1, .picture-container {
     font-weight: 700
 }
 .call-to-action {
-    display: flex;
     background-color: #3882F6;
     padding:30px 120px;
 }
@@ -100,4 +99,5 @@ ul, .header, .body-1, .picture-container {
 .footer {
     color:#F9FAF8;
     text-align: center;
+    padding:40px;
 }
