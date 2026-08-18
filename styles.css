@@ -35,6 +35,15 @@ button {
     border-width: 3px;
     font-size: 18px ;
     padding: 8px 36px;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #8cb7fb;
+}
+
+button:active {
+    background-color: #c8dbfa;
 }
 
 p{
