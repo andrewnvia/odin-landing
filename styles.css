@@ -3,15 +3,6 @@ body {
     margin: 0;
 }
 
-ul {
-    margin: 0px;
-    padding:0px;
-}
-
-li {
-    list-style: none;
-}
-
 a {
     color: #E5E7EB;
     text-decoration: none;
@@ -58,10 +49,33 @@ ul, .header, .body-1, .picture-container, .call-to-action {
     display:flex;
 }
 
+.header {
+    align-items: center;
+    padding:15px 0px;
+}
+
+.links {
+    margin-left: auto;
+}
+
+ul {
+    margin: 0px;
+    padding:0px;
+    gap: 25px;
+}
+
+li {
+    list-style: none;
+}
+
 .logo {
     font-size: 24px;
     color:#F9FAF8;
     font-weight: 900;
+}
+
+.body-1 {
+    padding:100px 0px;
 }
 
 .body-1 button {
@@ -91,6 +105,7 @@ ul, .header, .body-1, .picture-container, .call-to-action {
     font-size: 18px;
     font-weight: 700
 }
+
 .call-to-action {
     background-color: #3882F6;
     padding:30px 120px;
