@@ -131,7 +131,14 @@ li {
     padding-top: 10px;
 }
 
+.body-3 {
+    padding: 130px 0 100px;
+    box-sizing: border-box;
+}
+
 .quote {
+    padding-left: 130px;
+    padding-right: 90px;
     font-size: 36px;
     color:#1F2937;
     font-weight: 300;
@@ -139,8 +146,10 @@ li {
 
 .author {
     color:#1F2937;
-    font-size: 18px;
-    font-weight: 700
+    font-size: 24px;
+    font-weight: 700;
+    text-align: right;
+    padding-right: 120px;
 }
 
 .call-to-action {
