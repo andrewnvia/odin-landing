@@ -24,12 +24,17 @@ button {
     background-color: #3882F6;
     border-color: white;
     border-style: solid;
-    border-radius: 5px;
+    border-radius: 8px;
+    border-width: 3px;
+    font-size: 18px ;
+    padding: 8px 40px;
 }
 
 p{
     color: #E5E7EB;
     font-size: 18px;
+    margin-top: 0px;
+    margin-bottom: 16px;
 }
 
 .background-blue {
@@ -41,7 +46,7 @@ p{
 }
 
 .content {
-    max-width: 1200px;
+    max-width: 1000px;
     margin:0 auto;
 }
 
@@ -78,13 +83,24 @@ li {
     padding:100px 0px;
 }
 
+.description {
+    width: 50%;
+    padding-right: 60px;
+    box-sizing: border-box;
+}
+
 .body-1 button {
     border-color:#3882F6;
 }
 
 .body-1 .image {
+    display: flex;
     color: #E5E7EB;
     background-color: #86888d;
+    width: 50%;
+    height: 200px;
+    justify-content: center;
+    align-items: center;
 }
 
 .body-2 .image {
