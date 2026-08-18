@@ -21,7 +21,9 @@ h2 {
     padding:20px;
 }
 h3 {
+    font-size: 24px;
     color: white;
+    margin:0px;
 }
 
 button {
@@ -32,14 +34,13 @@ button {
     border-radius: 8px;
     border-width: 3px;
     font-size: 18px ;
-    padding: 8px 40px;
+    padding: 8px 36px;
 }
 
 p{
     color: #E5E7EB;
     font-size: 18px;
-    margin-top: 0px;
-    margin-bottom: 16px;
+    margin: 0px;
 }
 
 .background-blue {
@@ -94,6 +95,9 @@ li {
     box-sizing: border-box;
 }
 
+.description p {
+    margin-bottom: 16px;
+}
 .body-1 button {
     border-color:#3882F6;
 }
@@ -153,8 +157,15 @@ li {
 }
 
 .call-to-action {
+    align-items: center;
     background-color: #3882F6;
-    padding:30px 120px;
+    padding:50px 120px;
+    border-radius: 10px;
+    margin: 100px 0;
+}
+.call-to-action button {
+    height: fit-content;
+    margin-left: auto;
 }
 
 .footer {
